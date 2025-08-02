@@ -253,7 +253,7 @@ const StreamViewer = ({ gameData, onBack }) => {
                             {msg.username}
                           </span>
                           <span className="text-xs text-muted-foreground">
-                            {formatTimeAg(msg.timestamp)}
+                            {formatTimeAgo(msg.timestamp)}
                           </span>
                         </div>
                         <p className="text-slate-800 break-words">{msg.message}</p>
